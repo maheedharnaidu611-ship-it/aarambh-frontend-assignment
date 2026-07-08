@@ -1,0 +1,990 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarambh Academy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    
+    <style>
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee-slow {
+            display: inline-flex;
+            animation: marquee 50s linear infinite;
+            width: max-content;
+        }
+
+        /* Course Category Buttons */
+       </style>
+</head>
+<body class="bg-white text-[#111827] antialiased font-['Plus_Jakarta_Sans']">
+
+    <nav class="bg-[#0b163f] sticky top-0 z-50 w-full h-20">
+        <div class="w-full flex items-center justify-between h-full max-w-[1400px] my-0 mx-auto px-[30px]">
+            
+            <div class="flex items-center space-x-3.5 h-full">
+ <a href="index.html"
+   class="w-14 h-14 shrink-0 flex items-center justify-center cursor-pointer">
+
+    <img src="https://www.aarambhacademy.com/logo.png?v=1"
+         alt="Aarambh Academy Logo"
+         class="w-full h-full object-contain">
+
+</a>
+                <a href="index.html" class="flex flex-col justify-center cursor-pointer">
+                    <div class="text-2xl text-white tracking-wide leading-none mb-1 font-['Playfair_Display'] font-bold">Aarambh Academy</div>
+                    <div class="text-[10px] text-[#94a3b8] font-semibold tracking-widest uppercase leading-none font-['Plus_Jakarta_Sans']">Cat Coaching • Since 2025</div>
+                </a>
+            </div>
+            
+            <div class="hidden md:flex space-x-10 items-center h-full text-[16px] font-semibold text-[#cbd5e1] font-['Plus_Jakarta_Sans']">
+                
+                <a href="courses.html" class="hover:text-white transition-colors py-2 tracking-tight">All Courses</a>
+                
+                <div class="relative group h-full flex items-center">
+                    <button class="hover:text-white flex items-center gap-1.5 py-2 tracking-tight cursor-pointer">
+                        Latest Batches <i class="fa-solid fa-angle-down text-[12px] opacity-70 mt-0.5 group-hover:rotate-180 transition-transform"></i>
+                    </button>
+                    <div class="absolute top-[75px] left-1/2 -translate-x-1/2 w-64 bg-white rounded-xl shadow-2xl py-2 border border-gray-100 hidden group-hover:block transition-all z-50">
+                        <a href="Aarambh-Batch-2026.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-regular fa-circle-right text-orange-500"></i> Aarambh Batch CAT 2026
+                        </a>
+                        <a href="batches-nishchay.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-bolt text-orange-500"></i> Nishchay Batch
+                        </a>
+                        <a href="batches-pratham.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-layer-group text-orange-500"></i> Pratham Batch
+                        </a>
+                        <a href="batches-arjuna.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-xmark text-orange-500"></i> Arjuna Batch
+                        </a>
+                        <a href="batches-eklavya.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-regular fa-square text-orange-500"></i> Eklavya Batch
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative group h-full flex items-center">
+                    <button class="hover:text-white flex items-center gap-1.5 py-2 tracking-tight cursor-pointer">
+                        Practice & Mocks <i class="fa-solid fa-angle-down text-[12px] opacity-70 mt-0.5 group-hover:rotate-180 transition-transform"></i>
+                    </button>
+                    <div class="absolute top-[75px] left-1/2 -translate-x-1/2 w-64 bg-white rounded-xl shadow-2xl py-2 border border-gray-100 hidden group-hover:block transition-all z-50">
+                        <a href="mocks-pyq.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-regular fa-file-lines text-orange-500"></i> CAT PYQ Papers
+                        </a>
+                        <a href="mocks-free.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-regular fa-pen-to-square text-orange-500"></i> Free Mock Test
+                        </a>
+                        <a href="mocks-quantum.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-hashtag text-orange-500"></i> Quantum Quest QA Series
+                        </a>
+                        <a href="mocks-dilr.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-chart-simple text-orange-500"></i> Level Up DILR Series
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative group h-full flex items-center">
+                    <button class="hover:text-white flex items-center gap-1.5 py-2 tracking-tight cursor-pointer">
+                        Free Resources <i class="fa-solid fa-angle-down text-[12px] opacity-70 mt-0.5 group-hover:rotate-180 transition-transform"></i>
+                    </button>
+                    <div class="absolute top-[75px] left-1/2 -translate-x-1/2 w-64 bg-white rounded-xl shadow-2xl py-2 border border-gray-100 hidden group-hover:block transition-all z-50">
+                        <a href="resources-start.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-regular fa-circle-play text-orange-500"></i> Start Free with Aarambh
+                        </a>
+                        <a href="resources-algebra.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-scissors text-orange-500"></i> Algebra Marathon (Free)
+                        </a>
+                        <a href="resources-lokesh.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#0b163f] font-medium flex items-center gap-2">
+                            <i class="fa-regular fa-book text-orange-500"></i> Lokesh RC 125 (Free)
+                        </a>
+                    </div>
+                </div>
+                
+                <a href="blog.html" class="hover:text-white transition-colors py-2 tracking-tight">Blog</a>
+            </div>
+            
+            <div class="flex items-center h-full">
+                <button onclick="window.location.href='signup.html'" class="bg-[#f28e2b] text-white px-[26px] py-[11px] rounded-[10px] font-bold tracking-wide hover:bg-orange-600 transition-all text-[15px] leading-none shadow-sm font-['Plus_Jakarta_Sans'] cursor-pointer">
+                    Signup
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-[#f28e2b] text-white py-2.5 overflow-hidden whitespace-nowrap text-xs md:text-sm font-semibold tracking-wide font-['Plus_Jakarta_Sans']">
+        <div class="animate-marquee-slow flex space-x-12">
+            <span> 🎓 India's Most Trusted CAT Online Coaching &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 🕒 Live Classes + Recorded Sessions — Learn at Your Pace &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 💬 Doubt Clearing Sessions Every Week &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp;  🎯 CAT 2026 Admissions Open — Limited Seats Available &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 👨‍🏫 Classes by Top Educators from Leading Coaching Institutes &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 📚 10,000+ Practice Questions & 50+ Full Mock Tests &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 🎓 Personalised 1-on-1 Mentorship for Every Student </span>
+            <span>🎓 India's Most Trusted CAT Online Coaching &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 🕒 Live Classes + Recorded Sessions — Learn at Your Pace &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 💬 Doubt Clearing Sessions Every Week &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp;  🎯 CAT 2026 Admissions Open — Limited Seats Available &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 👨‍🏫 Classes by Top Educators from Leading Coaching Institutes &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 📚 10,000+ Practice Questions & 50+ Full Mock Tests &nbsp;&nbsp;&nbsp;&nbsp;🔶&nbsp;&nbsp;&nbsp;&nbsp; 🎓 Personalised 1-on-1 Mentorship for Every Student </span>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="max-w-[1400px] mx-auto px-[30px] pt-10 pb-6">
+
+    <div class="flex items-center gap-3 text-[18px] text-gray-500">
+
+        <a href="index.html"
+           class="hover:text-[#101a74] transition">
+            Store
+        </a>
+
+        <span>/</span>
+
+        <a href="courses.html"
+           class="hover:text-[#101a74] transition">
+            Courses
+        </a>
+
+        <span>/</span>
+
+        <a href="pratham-batch.html"
+           class="text-[#101a74] font-medium hover:underline">
+            CAT Pratham Batch
+        </a>
+
+    </div>
+
+    <hr class="mt-4 border-gray-300">
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ===================== COURSE DETAILS ===================== -->
+<!-- ===================== COURSE DETAILS ===================== -->
+<section class="max-w-[1400px] mx-auto px-[30px] py-10">
+
+    <div class="grid lg:grid-cols-[1fr_330px] gap-10">
+
+        <!-- ====================================================== -->
+        <!-- LEFT CONTENT -->
+        <!-- ====================================================== -->
+        <div>
+
+            <!-- TOP -->
+            <div class="grid lg:grid-cols-[520px_1fr] gap-10 items-start">
+
+                <!-- LEFT -->
+                <div>
+
+                    <img
+                        src="https://d502jbuhuh9wk.cloudfront.net/courses/6980890014c0f53491e6ad6a/6980890014c0f53491e6ad6a_scaled_cover.jpg?v=1"
+                        alt=""
+                        class="w-full rounded-xl border border-gray-200 shadow">
+
+                    <!-- PRICE -->
+                    <div class="mt-8">
+
+                        <div class="flex items-end gap-4">
+
+                            <span class="text-[60px] text-orange-500 font-light leading-none">
+                                ₹11999
+                            </span>
+
+                            <span class="text-gray-600 text-lg mb-2">
+                                including 18% GST
+                            </span>
+
+                        </div>
+
+                        <a href="checkout.html"
+                           class="mt-7 inline-block
+                                  bg-[#111b78]
+                                  hover:bg-[#0c155f]
+                                  text-white
+                                  px-16
+                                  py-5
+                                  rounded-3xl
+                                  text-[22px]
+                                  font-medium
+                                  transition">
+
+                            Buy now for ₹11999
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT DETAILS -->
+                <div>
+
+                    <h1 class="text-[52px] leading-tight font-light text-gray-700">
+                        Pratham Quants Individual
+                    </h1>
+
+                    <div class="mt-4 flex gap-3">
+
+                        <span
+                            class="w-3 h-3 rounded-full bg-pink-500 mt-3">
+                        </span>
+
+                        <p class="text-[20px] font-semibold leading-8 text-gray-700">
+
+                            One mentor. One course.
+                            Complete Quant mastery.
+
+                            <br>
+
+                            If you study Quant from Raman Sir,
+                            nothing else is required — ever.
+
+                        </p>
+
+                    </div>
+
+                    <p class="mt-6 text-[20px] text-gray-600 leading-9">
+
+                        Get structured learning,
+                        focused strategies &
+                        exhaustive practice for CAT-level excellence.
+
+                    </p>
+
+                    <!-- DETAILS -->
+
+                    <div class="mt-12">
+
+                        <div class="flex items-center gap-4">
+
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-8 h-8 text-[#101a74]"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                                stroke-width="2">
+
+                                <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M4 7l8-4 8 4-8 4-8-4zm0 5l8 4 8-4m-16 5l8 4 8-4"/>
+
+                            </svg>
+
+                            <span class="text-3xl text-[#101a74]">
+                                3 Courses
+                            </span>
+
+                        </div>
+
+                        <p class="mt-8 text-xl">
+
+                            Language :
+
+                            <span class="font-medium text-[#101a74]">
+
+                                Hinglish
+
+                            </span>
+
+                        </p>
+
+                        <p class="mt-8 text-xl uppercase">
+
+                            VALID TILL :
+
+                            <span class="text-[#101a74]">
+
+                                2027-01-05
+
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ====================================================== -->
+  <!-- ====================================================== -->
+<!-- DESCRIPTION TABS -->
+<!-- ====================================================== -->
+
+<div class="mt-20">
+
+    <!-- Tabs -->
+    <div class="grid grid-cols-3 border-b border-gray-300">
+
+        <button
+            id="tab-description"
+            class="tab-btn py-4 text-[#101a74] border-b-2 border-[#101a74] font-semibold transition">
+
+            Description
+
+        </button>
+
+        <button
+            id="tab-package"
+            class="tab-btn py-4 text-gray-700 transition">
+
+            Package Content
+
+        </button>
+
+        <button
+            id="tab-how"
+            class="tab-btn py-4 text-gray-700 transition">
+
+            How to Use
+
+        </button>
+
+    </div>
+
+
+
+
+
+    <!-- ====================================================== -->
+    <!-- DESCRIPTION -->
+    <!-- ====================================================== -->
+
+    <div id="description-content" class="tab-content pt-10">
+
+        <h2 class="text-[34px] font-semibold text-gray-800">
+            Description:
+        </h2>
+
+        <p class="mt-6 text-[18px] leading-9 text-gray-600">
+            Quant Package for CAT 2026 by Raman Sir is a rigorous
+            course designed to help students excel in the Quantitative
+            Ability section of CAT. The course covers all major topics,
+            shortcuts, practice questions and exam-level strategies to
+            strengthen your quantitative aptitude.
+        </p>
+
+        <h3 class="mt-12 text-[28px] font-semibold">
+            Key Highlights
+        </h3>
+
+        <ul class="mt-5 pl-6 list-disc space-y-3 text-[18px] text-gray-600 leading-8">
+
+            <li>Expert guidance from Raman Sir.</li>
+
+            <li>Concepts from Basic to Advanced.</li>
+
+            <li>CAT Level Assignments after every topic.</li>
+
+            <li>Chapter-wise Tests.</li>
+
+            <li>Recorded + Live Sessions.</li>
+
+            <li>Doubt Solving Sessions.</li>
+
+        </ul>
+
+        <h3 class="mt-12 text-[28px] font-semibold">
+            What You Will Learn
+        </h3>
+
+        <div class="mt-8 space-y-10">
+
+            <div>
+
+                <h4 class="text-[22px] font-semibold">
+                    Algebra
+                </h4>
+
+                <p class="mt-2 text-[18px] leading-8 text-gray-600">
+                    Complete Algebra from Basics to CAT Advanced Level
+                    including Linear Equations, Quadratic Equations,
+                    Logarithms, Functions, Inequalities,
+                    Progressions and Modern Maths.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4 class="text-[22px] font-semibold">
+                    Arithmetic
+                </h4>
+
+                <p class="mt-2 text-[18px] leading-8 text-gray-600">
+                    Percentages, Profit & Loss, Ratio,
+                    Time & Work, Time Speed Distance,
+                    Mixtures, Averages and Interest.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4 class="text-[22px] font-semibold">
+                    Geometry
+                </h4>
+
+                <p class="mt-2 text-[18px] leading-8 text-gray-600">
+                    Complete Geometry including Triangles,
+                    Circles, Coordinate Geometry,
+                    Mensuration and Quadrilaterals.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4 class="text-[22px] font-semibold">
+                    Number System
+                </h4>
+
+                <p class="mt-2 text-[18px] leading-8 text-gray-600">
+                    Divisibility, HCF-LCM, Remainders,
+                    Base Systems, Factors and Number Theory.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+    <!-- ====================================================== -->
+    <!-- PACKAGE CONTENT -->
+    <!-- ====================================================== -->
+
+    <div id="package-content" class="tab-content hidden pt-10">
+
+        <h2 class="text-[34px] font-semibold">
+
+            Package Content
+
+        </h2>
+
+        <div class="mt-8 grid md:grid-cols-2 gap-8">
+
+            <div class="border rounded-xl p-6">
+
+                <h3 class="font-semibold text-xl">
+                    Live Classes
+                </h3>
+
+                <p class="mt-3 text-gray-600 leading-8">
+                    Interactive live classes covering the
+                    complete Quant syllabus.
+                </p>
+
+            </div>
+
+            <div class="border rounded-xl p-6">
+
+                <h3 class="font-semibold text-xl">
+                    Recorded Lectures
+                </h3>
+
+                <p class="mt-3 text-gray-600 leading-8">
+                    Unlimited recordings available till validity.
+                </p>
+
+            </div>
+
+            <div class="border rounded-xl p-6">
+
+                <h3 class="font-semibold text-xl">
+                    Practice Assignments
+                </h3>
+
+                <p class="mt-3 text-gray-600 leading-8">
+                    Topic-wise assignments after every lecture.
+                </p>
+
+            </div>
+
+            <div class="border rounded-xl p-6">
+
+                <h3 class="font-semibold text-xl">
+                    Mock Tests
+                </h3>
+
+                <p class="mt-3 text-gray-600 leading-8">
+                    CAT-level mocks with detailed performance analysis.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+    <!-- ====================================================== -->
+    <!-- HOW TO USE -->
+    <!-- ====================================================== -->
+
+    <div id="how-content" class="tab-content hidden pt-10">
+
+        <h2 class="text-[34px] font-semibold">
+
+            How to Use
+
+        </h2>
+
+        <ol class="mt-8 list-decimal pl-8 space-y-4 text-[18px] text-gray-600 leading-8">
+
+            <li>Purchase the course.</li>
+
+            <li>Login with your registered account.</li>
+
+            <li>Go to My Courses.</li>
+
+            <li>Attend Live Classes or watch Recordings.</li>
+
+            <li>Complete Assignments.</li>
+
+            <li>Attempt Mock Tests regularly.</li>
+
+            <li>Track your progress and improve consistently.</li>
+
+        </ol>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- ====================================================== -->
+<!-- TAB SWITCH SCRIPT -->
+<!-- ====================================================== -->
+
+<script>
+
+const tabs = {
+    description: document.getElementById("description-content"),
+    package: document.getElementById("package-content"),
+    how: document.getElementById("how-content")
+};
+
+const buttons = {
+    description: document.getElementById("tab-description"),
+    package: document.getElementById("tab-package"),
+    how: document.getElementById("tab-how")
+};
+
+function showTab(tab){
+
+    Object.values(tabs).forEach(section=>{
+        section.classList.add("hidden");
+    });
+
+    Object.values(buttons).forEach(button=>{
+
+        button.classList.remove(
+            "text-[#101a74]",
+            "border-b-2",
+            "border-[#101a74]",
+            "font-semibold"
+        );
+
+        button.classList.add("text-gray-700");
+
+    });
+
+    tabs[tab].classList.remove("hidden");
+
+    buttons[tab].classList.remove("text-gray-700");
+
+    buttons[tab].classList.add(
+        "text-[#101a74]",
+        "border-b-2",
+        "border-[#101a74]",
+        "font-semibold"
+    );
+
+}
+
+document.getElementById("tab-description").addEventListener("click", function () {
+    showTab("description");
+});
+
+document.getElementById("tab-package").addEventListener("click", function () {
+    showTab("package");
+});
+
+document.getElementById("tab-how").addEventListener("click", function () {
+    showTab("how");
+});
+
+</script>
+<!-- END LEFT CONTENT -->
+</div>
+
+<!-- ================= RIGHT SIDEBAR ================= -->
+
+<aside class="w-full">
+
+    <div class="sticky top-28">
+
+        <h2 class="text-[34px] font-semibold mb-6">
+            Other Courses
+        </h2>
+
+        <div class="space-y-7 h-[1200px] overflow-y-auto pr-2">
+
+            <!-- Card 1 -->
+            <a href="pratham-batch.html"
+                class="block rounded-2xl border border-gray-200 overflow-hidden bg-white shadow-sm hover:shadow-lg transition">
+
+                <img
+                    src="https://d502jbuhuh9wk.cloudfront.net/courses/69af0a4a8666185122f38850/69af0a4a8666185122f38850_scaled_cover.jpg?v=1"
+                    class="w-full">
+
+                <div class="p-5">
+
+                    <h3 class="text-[23px] font-semibold">
+                        PRATHAM for CAT 2026
+                    </h3>
+
+                    <p class="mt-6 text-gray-500 text-lg">
+                        8 Courses
+                    </p>
+
+                    <p class="mt-1 text-[#101a74] text-xl font-semibold">
+                        ₹30,000
+                    </p>
+
+                    <p class="mt-5 text-gray-400">
+                        Flexible pricing plans
+                    </p>
+
+                </div>
+
+            </a>
+
+            <!-- Card 2 -->
+            <a href="varc.html"
+                class="block rounded-2xl border border-gray-200 overflow-hidden bg-white shadow-sm hover:shadow-lg transition">
+
+                <img
+                    src="https://d502jbuhuh9wk.cloudfront.net/courses/69af0a4a8666185122f38850/69af0a4a8666185122f38850_scaled_cover.jpg?v=1"
+                    class="w-full">
+
+                <div class="p-5">
+
+                    <h3 class="text-[23px] font-semibold">
+                        Pratham VARC Individual
+                    </h3>
+
+                    <p class="mt-6 text-gray-500 text-lg">
+                        3 Courses
+                    </p>
+
+                    <p class="mt-1 text-[#101a74] text-xl font-semibold">
+                        ₹11,999
+                    </p>
+
+                </div>
+
+            </a>
+
+            <!-- Card 3 -->
+            <a href="dilr.html"
+                class="block rounded-2xl border border-gray-200 overflow-hidden bg-white shadow-sm hover:shadow-lg transition">
+
+                <img
+                    src="https://d502jbuhuh9wk.cloudfront.net/courses/69af0a4a8666185122f38850/69af0a4a8666185122f38850_scaled_cover.jpg?v=1"
+                    class="w-full">
+
+                <div class="p-5">
+
+                    <h3 class="text-[23px] font-semibold">
+                        Pratham DILR Individual
+                    </h3>
+
+                    <p class="mt-6 text-gray-500 text-lg">
+                        3 Courses
+                    </p>
+
+                    <p class="mt-1 text-[#101a74] text-xl font-semibold">
+                        ₹11,999
+                    </p>
+
+                </div>
+
+            </a>
+
+            <!-- Card 4 -->
+            <a href="quant.html"
+                class="block rounded-2xl border border-gray-200 overflow-hidden bg-white shadow-sm hover:shadow-lg transition">
+
+                <img
+                    src="https://d502jbuhuh9wk.cloudfront.net/courses/69af0a4a8666185122f38850/69af0a4a8666185122f38850_scaled_cover.jpg?v=1"
+                    class="w-full">
+
+                <div class="p-5">
+
+                    <h3 class="text-[23px] font-semibold">
+                        Pratham Quant Individual
+                    </h3>
+
+                    <p class="mt-6 text-gray-500 text-lg">
+                        3 Courses
+                    </p>
+
+                    <p class="mt-1 text-[#101a74] text-xl font-semibold">
+                        ₹11,999
+                    </p>
+
+                </div>
+
+            </a>
+
+            <!-- Duplicate as needed -->
+            <!-- Since this is a frontend assignment, you can copy these cards 4-5 more times -->
+
+        </div>
+
+    </div>
+
+</aside>
+
+</div>
+
+</section>
+
+<!-- ===================== END COURSE DETAILS ===================== -->
+<!-- ===================== END COURSE DETAILS ===================== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+
+<footer class="bg-[#101a74] text-white py-16">
+
+    <div class="max-w-[1400px] mx-auto px-[30px]">
+
+        <div class="grid md:grid-cols-3 gap-16">
+
+            <!-- Left -->
+
+            <div>
+
+                <img src="https://www.aarambhacademy.com/logo.png?v=1"
+                     alt="Aarambh Academy"
+                     class="w-24 mb-8">
+
+                <p class="text-[20px] leading-10 text-gray-200 max-w-md">
+                    Aarambh Academy is shaping the future of CAT coaching with
+                    innovative learning and a commitment to student success.
+                </p>
+
+            </div>
+
+            <!-- Center -->
+
+            <div>
+
+                <h3 class="text-[34px] font-semibold mb-8">
+                    Quick Links
+                </h3>
+
+                <ul class="space-y-5 text-[21px]">
+
+                    <li>
+                        <a href="refund-policy.html"
+                           class="hover:text-yellow-300 transition">
+                            Refund Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="terms.html"
+                           class="hover:text-yellow-300 transition">
+                            Terms of Use
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="privacy-policy.html"
+                           class="hover:text-yellow-300 transition">
+                            Privacy Policy
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Right -->
+
+            <div>
+
+                <h3 class="text-[34px] font-semibold mb-8">
+                    Contact Us
+                </h3>
+
+                <div class="space-y-8">
+
+                    <div>
+
+                        <h4 class="font-semibold text-[22px]">
+                            For Admissions
+                        </h4>
+
+                        <a href="mailto:admissions@aarambhacademy.co.in"
+                           class="block mt-2 text-gray-200 hover:text-white">
+                            admissions@aarambhacademy.co.in
+                        </a>
+
+                        <a href="tel:+919872724440"
+                           class="block mt-2 text-gray-200 hover:text-white">
+                            +91 9872724440
+                        </a>
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="font-semibold text-[22px]">
+                            For Support
+                        </h4>
+
+                        <a href="mailto:support@aarambhacademy.co.in"
+                           class="block mt-2 text-gray-200 hover:text-white">
+                            support@aarambhacademy.co.in
+                        </a>
+
+                        <a href="tel:+919140116983"
+                           class="block mt-2 text-gray-200 hover:text-white">
+                            +91 9140116983
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+
+        <div class="border-t border-white/20 mt-14 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <p class="text-gray-300 text-[18px]">
+                © 2025 Aarambh Academy. All Rights Reserved.
+            </p>
+
+            <p class="text-gray-300 text-[18px]">
+                Developed by <span class="font-semibold text-white">Maheedhar Naidu</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
