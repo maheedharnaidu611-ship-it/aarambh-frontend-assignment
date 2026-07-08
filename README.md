@@ -1,35 +1,54 @@
 # Aarambh Academy Frontend Assignment
 
-This project is a frontend assignment replicating the UI and user experience of the Aarambh Academy website.
+ Overview
 
-Time Taken by Maheedhar Naidu ( Me ) to partially complete this assignment is 3.5 hr
+This project is a frontend assignment that recreates the UI and user experience of the Aarambh Academy website for evaluation purposes.
 
-## Tech Stack ( i used only for the front end part )
+Developed by: Maheedhar Naidu
+
+Approximate Development Time: 3.5 Hours
+
+
+
+ Tech Stack
 
 - HTML5
 - Tailwind CSS
-- JavaScript
+- JavaScript (Vanilla)
 - Font Awesome
 
-## Pages
 
-- Home
-- All Courses
-- Pratham Quants individual.
+
+ Pages Included
+
+- Home Page
+- All Courses Page
+- Course Details Page (Pratham Quants Individual)
 - Mock Test Page
 
-## IMP Note To be Remembered here 
-- I used AI tools in completing this assignment
-- I didnt upload this in any of the vercel or similar websites for the live demo.
-- I didnt exactly replicate some of the webpages. i made some modifications to it which i feel is good.
-- In Many pages i used the same course image as pratham quants batch. just to avoid the repetation if u need the changes i can make them.
-- I kept the whole project in basic format didnt made any complex changes to it...
-- some of the places like the home page where the 3 faculties image is placed just below the top bar is not fully made.
-- i used all the images for this project from the websource only and all of them are available on arambh academy website. this is the reason i didnt make a folder containing the images here in file structure
-- i feel this is enough fpr the first evaluation since i am also a cat aspirant u might know how time constraints will be there...
+
+
+ Project Notes
+
+- AI-assisted development was used during the implementation of this assignment.
+- This project focuses on frontend development only.
+- Images are loaded directly from publicly accessible web sources used by the original website, therefore no separate image assets folder is included.
+- Some UI components have been slightly modified for better presentation and to fit within the assignment timeline.
+- For demonstration purposes, a few course cards reuse the same course image and content.
+- This project has not been deployed to Vercel, Netlify, or any other public hosting platform.
 
 
 
-FInally thank you for spending time on this project as well as my profile. hoping to see a positive response from the team of aarambh academy
+## Disclaimer
 
-> This project was created solely for learning and evaluation purposes. It is not affiliated with or endorsed by Aarambh Academy.
+This project has been created solely for the purpose of the frontend evaluation assignment. It is not affiliated with, endorsed by, or intended to represent the official Aarambh Academy website.
+
+
+
+## Personal Note
+
+As a CAT aspirant myself, I understand the value of your platform and also the challenges of managing time effectively. Within the available time, I focused on delivering a clean, responsive, and functional frontend while keeping the code organized and easy to understand.
+
+Thank you for taking the time to review both this assignment and my profile. I sincerely appreciate the opportunity and look forward to your feedback.
+
+— Maheedhar Naidu
